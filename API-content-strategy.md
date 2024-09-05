@@ -11,3 +11,11 @@ By ensuring Cloudflare’s API content is straightforward, easy to navigate, and
 * [API content types](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/)
 * [Guidelines for cURL commands](https://developers.cloudflare.com/style-guide/api-content-strategy/guidelines-for-curl-commands/)
 * [Method types & common verbs](https://developers.cloudflare.com/style-guide/api-content-strategy/method-types-and-command-verbs/)
+
+# API content types
+
+* [Deprecated APIs](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/deprecated-apis/)
+* [Get started - API](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/get-started-api/)
+* [Resources](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/resources/)
+* [Endpoints](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/endpoints/)
+* [Parameters](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/parameters/)
