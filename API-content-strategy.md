@@ -14,8 +14,12 @@ By ensuring Cloudflare’s API content is straightforward, easy to navigate, and
 
 # API content types
 
+## Overview
+
 * [Deprecated APIs](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/deprecated-apis/)
 * [Get started - API](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/get-started-api/)
 * [Resources](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/resources/)
 * [Endpoints](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/endpoints/)
 * [Parameters](https://developers.cloudflare.com/style-guide/api-content-strategy/api-content-types/parameters/)
+
+
